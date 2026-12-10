@@ -1,0 +1,16 @@
+# Staging is a separate database and a separate secret set from development and production.
+APP_ENV=staging
+APP_URL=https://staging-crm.instacertify.com
+DATABASE_PATH=data/staging/crm.sqlite
+SESSION_SECRET=replace-with-a-long-staging-secret
+CREDENTIALS_KEY=replace-with-a-long-staging-credentials-key
+LEAD_CORS_ORIGIN=https://staging.instacertify.com
+
+INSTACERTIFY_API_BASE_URL=
+INSTACERTIFY_API_KEY=
+ZOHO_ACCOUNTS_URL=https://accounts.zoho.in
+ZOHO_API_BASE=https://www.zohoapis.in/books/v3
+ZOHO_CLIENT_ID=
+ZOHO_CLIENT_SECRET=
+ZOHO_REFRESH_TOKEN=
+ZOHO_ORG_ID=

@@ -1,0 +1,18 @@
+# Development uses its own database under data/development.
+# Copy to nowhere required: the app runs with these defaults when APP_ENV=development.
+APP_ENV=development
+APP_URL=http://localhost:3000
+DATABASE_PATH=data/development/crm.sqlite
+SESSION_SECRET=dev-only-session-secret-change-me
+CREDENTIALS_KEY=dev-only-credentials-key-change-me
+LEAD_CORS_ORIGIN=http://localhost:3000
+
+# Optional. Leave blank until the real keys exist. Never commit live values.
+INSTACERTIFY_API_BASE_URL=
+INSTACERTIFY_API_KEY=
+ZOHO_ACCOUNTS_URL=https://accounts.zoho.in
+ZOHO_API_BASE=https://www.zohoapis.in/books/v3
+ZOHO_CLIENT_ID=
+ZOHO_CLIENT_SECRET=
+ZOHO_REFRESH_TOKEN=
+ZOHO_ORG_ID=
