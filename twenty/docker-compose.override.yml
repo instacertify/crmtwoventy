@@ -1,0 +1,10 @@
+# Host-only. docker-compose.yml stays the official Twenty v2.70.0 file.
+# The first boot runs database migrations before /healthz answers.
+services:
+  server:
+    healthcheck:
+      test: curl --fail http://localhost:3000/healthz
+      interval: 5s
+      timeout: 5s
+      retries: 36
+      start_period: 180s

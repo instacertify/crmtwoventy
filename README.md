@@ -1,8 +1,12 @@
 # Instacertify CRM
 
-Instacertify CRM captures a lead, quotes it, and keeps the consulting, testing and certification work on that customer's profile.
+Instacertify CRM is [Twenty](https://github.com/twentyhq/twenty) `v2.70.0`. The server, worker, database, and interface are the official image `twentycrm/twenty:v2.70.0`. That image and `twenty/docker-compose.yml` stay unmodified. Instacertify branding and workflows are added around Twenty: the workspace name and logo in Settings, then a Twenty app for leads, quotations, testing, and certification.
 
-It follows the shape of [Twenty](https://github.com/twentyhq/twenty): a person, a company, an opportunity, work, and files. Twenty's core is not imported or patched. Instacertify's own objects — lead sources, the quotation library, lab prices, test requests, document requests, and Zoho proformas — live in this application. Changing them does not require editing Twenty.
+Start it from [`twenty/README.md`](twenty/README.md). Open http://localhost:3000.
+
+## Earlier prototype
+
+The Next.js application in this repository was a first pass at the Instacertify workflows. It is not Twenty. Those workflows move into a Twenty app one feature at a time. Until a workflow has moved, the notes below describe the behaviour the app has to keep.
 
 ## Environments
 
@@ -22,7 +26,9 @@ Copy `env/development.example`, `env/staging.example` or `env/production.example
 
 Each feature has its own file in `migrations/`. Add a new file for a new change. Do not edit a migration that has already been applied. The app applies pending files on startup and records them in `schema_migrations`.
 
-## Run it
+## Run the prototype
+
+Twenty is the app on port 3000. Stop it before starting this prototype, or the two servers will fight for that port.
 
 ```bash
 npm install
@@ -30,8 +36,6 @@ npm test
 npm run seed
 npm run dev
 ```
-
-Open http://localhost:3000.
 
 Development sign-in, after seeding:
 
