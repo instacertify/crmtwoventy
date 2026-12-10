@@ -12,7 +12,7 @@ docker compose up -d
 
 Open http://localhost:3000. The development workspace is named Instacertify. Sign in as `admin@instacertify.test` / `Instacertify-Admin-1`. Upload the logo under Settings → General.
 
-`docker-compose.override.yml` only lengthens the server health check so the first database migration can finish. It does not change the Twenty image.
+`docker-compose.override.yml` lengthens the server health check so the first database migration can finish, and sets `LOGIC_FUNCTION_TYPE=LOCAL` so Instacertify app functions run on this machine. It does not change the Twenty image.
 
 On a host whose legacy iptables `FORWARD` policy is `DROP`, containers cannot reach Postgres. Run `sudo iptables-legacy -P FORWARD ACCEPT` before `docker compose up`.
 
