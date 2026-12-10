@@ -5,6 +5,7 @@ export default defineNavigationMenuItem({
   name: 'document-requests',
   icon: 'IconFiles',
   position: 12,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.OBJECT,
   targetObjectUniversalIdentifier: 'b5e04235-93ea-4525-bd72-6089ca07ebf3',
 });

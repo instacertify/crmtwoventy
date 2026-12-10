@@ -13,6 +13,7 @@ export default defineNavigationMenuItem({
   name: 'capture',
   icon: 'IconInbox',
   position: -1,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.PAGE_LAYOUT,
   pageLayoutUniversalIdentifier: MAIN_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,
 });

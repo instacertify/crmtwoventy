@@ -5,6 +5,7 @@ export default defineNavigationMenuItem({
   name: 'lead-sources',
   icon: 'IconRoute',
   position: 1,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.OBJECT,
   targetObjectUniversalIdentifier: '1c2d2adb-c20a-4691-8ab2-f8bd6ec1398f',
 });

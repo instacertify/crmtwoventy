@@ -5,6 +5,7 @@ export default defineNavigationMenuItem({
   name: 'test-requests',
   icon: 'IconClipboardCheck',
   position: 10,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.OBJECT,
   targetObjectUniversalIdentifier: '1aceee4b-3975-4fd0-a496-f702254c243b',
 });

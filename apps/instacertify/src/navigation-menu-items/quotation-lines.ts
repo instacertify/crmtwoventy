@@ -5,6 +5,7 @@ export default defineNavigationMenuItem({
   name: 'quotation-lines',
   icon: 'IconListDetails',
   position: 14,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.OBJECT,
   targetObjectUniversalIdentifier: '6816291b-6301-4fdb-9228-e31d4d58a5ac',
 });

@@ -5,6 +5,7 @@ export default defineNavigationMenuItem({
   name: 'customer-drive',
   icon: 'IconFolderOpen',
   position: 13,
+  parentUniversalIdentifier: '20202020-b00e-4b0e-8b0e-c0aba11c000e',
   type: NavigationMenuItemType.OBJECT,
   targetObjectUniversalIdentifier: '7243a860-f6d4-4bd7-a98a-1be6e2f60f6f',
 });
